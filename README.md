@@ -75,7 +75,7 @@ src/test/java/com/example/tests/mobile/WikiMobileTests.java через IntelliJ 
 
 ✅ Реализовано 4 веб-сценария 
 
-![img.png](img.png)
+![image.png](image.png)
 
 
 ✅ Реализовано 3 мобильных сценария.
